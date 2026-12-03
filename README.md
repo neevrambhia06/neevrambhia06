@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="Neev Rambhia — software engineer, full-stack & applied AI" width="100%" />
+<img src="./header.svg" alt="Neev Rambhia — software engineer, full-stack & applied AI" width="100%" />
 
 I build products end to end — data model, API, interface, deploy. Lately that means
 tools that sit between developers and their code.
