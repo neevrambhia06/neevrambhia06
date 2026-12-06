@@ -14,7 +14,7 @@ logic breaks. Repo parsing → knowledge graph → evidence-backed answers.
 | | | |
 |:--|:--|:--|
 | **[CodeAtlas](https://github.com/neevrambhia06/CodeAtlas)** | Codebase understanding engine: capabilities, gaps, architecture, from source alone | `Python` `Neo4j` `Next.js` |
-| **[Royalty Auditor](https://github.com/neevrambhia06/royalty-auditor)** | Multi-agent audit pipeline that checks 100k+ streaming logs against tiered royalty contracts to find underpayments · [live](https://digital-license-royalty-auditor-rabs77fzt.vercel.app/) | `FastAPI` `React` |
+| **[Royalty Auditor](https://github.com/neevrambhia06/royalty-auditor)** | Multi-agent audit pipeline that checks 100k+ streaming logs against tiered royalty contracts to find underpayments · [live](https://digital-license-royalty-auditor.vercel.app/) | `FastAPI` `React` |
 | **[CodeSpace](https://github.com/neevrambhia06/codespace)** | IDE-style workspace for projects, tasks, snippets and notes, with role-based access · [live](https://codespace-five.vercel.app) | `Next.js` `Prisma` `Better Auth` |
 | **[VOLTpark](https://github.com/neevrambhia06/Voltpark)** | Parking and EV-charging bookings with payments, barcode passes and owner dashboards · [live](https://voltpark-kappa.vercel.app) | `React` `Supabase` `Razorpay` |
 | **[Fixora](https://github.com/neevrambhia06/Fixora)** | Campus issue reporting and maintenance tracking, containerised REST backend · [live](https://fixora-issues-in-solution-out.vercel.app) | `Spring Boot` `React` `Docker` |
