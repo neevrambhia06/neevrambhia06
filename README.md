@@ -13,12 +13,12 @@ logic breaks. Repo parsing → knowledge graph → evidence-backed answers.
 
 | | | |
 |:--|:--|:--|
-| **[CodeAtlas](https://github.com/neevrambhia06/CodeAtlas)** | Codebase understanding engine: capabilities, gaps, architecture, from source alone | `Python` `LLMs` `graphs` |
-| **[DLRA](https://github.com/neevrambhia06/digital_license_royalty_auditor)** | Multi-agent audit pipeline reconciling 100k+ streaming logs against tiered royalty contracts to find revenue leakage · [live](https://digital-license-royalty-auditor-rabs77fzt.vercel.app/) | `TypeScript` `Python` |
+| **[CodeAtlas](https://github.com/neevrambhia06/CodeAtlas)** | Codebase understanding engine: capabilities, gaps, architecture, from source alone | `Python` `Neo4j` `Next.js` |
+| **[Royalty Auditor](https://github.com/neevrambhia06/royalty-auditor)** | Multi-agent audit pipeline that checks 100k+ streaming logs against tiered royalty contracts to find underpayments · [live](https://digital-license-royalty-auditor-rabs77fzt.vercel.app/) | `FastAPI` `React` |
 | **[CodeSpace](https://github.com/neevrambhia06/codespace)** | IDE-style workspace for projects, tasks, snippets and notes, with role-based access · [live](https://codespace-five.vercel.app) | `Next.js` `Prisma` `Better Auth` |
-| **[APIdex](https://github.com/neevrambhia06/APIdex)** | Discover, compare and monitor public APIs; key vault, reviews, subscriptions | `Next.js` `Supabase` `Razorpay` |
-| **[VOLTpark](https://github.com/neevrambhia06/Voltpark)** | Parking + EV charging bookings with live availability, payments and role dashboards · [live](https://voltpark-kappa.vercel.app) | `React` `Supabase` `Razorpay` |
-| **[Fixora](https://github.com/neevrambhia06/CampusFix-Exp9)** | Campus issue reporting and maintenance workflow, containerised REST backend · [live](https://fixora-issues-in-solution-out.vercel.app) | `Spring Boot` `React` `Docker` |
+| **[VOLTpark](https://github.com/neevrambhia06/Voltpark)** | Parking and EV-charging bookings with payments, barcode passes and owner dashboards · [live](https://voltpark-kappa.vercel.app) | `React` `Supabase` `Razorpay` |
+| **[Fixora](https://github.com/neevrambhia06/Fixora)** | Campus issue reporting and maintenance tracking, containerised REST backend · [live](https://fixora-issues-in-solution-out.vercel.app) | `Spring Boot` `React` `Docker` |
+| **[CampusFlow](https://github.com/neevrambhia06/campusflow)** | Tracks lab assignments from release to faculty sign-off, so nothing misses a deadline · [live](https://campusflow-delta-green.vercel.app) | `React` `TypeScript` `Supabase` |
 
 &nbsp;
 
@@ -35,7 +35,7 @@ if it isn't measured, it isn't done
 
 ### Toolbox
 
-`TypeScript` `Python` `Java` · `Next.js` `React` `Node` `Spring Boot` · `Postgres` `Supabase` `Prisma` · `Docker` `Vercel` `Render`
+`TypeScript` `Python` `Java` · `Next.js` `React` `FastAPI` `Spring Boot` · `Postgres` `Supabase` `Prisma` `Neo4j` · `Docker` `Vercel` `Render`
 
 &nbsp;
 
